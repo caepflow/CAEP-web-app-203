@@ -1,0 +1,12 @@
+id: bdfe5549-83dc-423c-8f95-7c8060006406
+name: Scenario
+type: scenario
+description: Example of scenario
+namespace: Ca.CaepFlow.Domain.Scenario
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    component:
+      x: 140.5
+      y: 582.5
